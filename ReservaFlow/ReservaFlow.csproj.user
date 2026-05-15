@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="UI\FrmLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UI\FrmNuevaReserva.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UI\FrmPrincipal.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UI\FrmRecursos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UI\FrmReportes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UI\FrmReservas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UI\FrmSedes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UI\FrmUsuarios.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
